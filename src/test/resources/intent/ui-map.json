@@ -1,0 +1,2491 @@
+{
+  "PreLoginScreen" : {
+    "name" : "PreLoginScreen",
+    "fingerprints" : [ "b556775b" ],
+    "elements" : {
+      "android:id/content" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "android:id/content",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeApplication",
+          "confidence" : 0.7
+        }
+      },
+      "[<'OB-CUWEL-1'>]CK1" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "[<'OB-CUWEL-1'>]CK1",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "OB-CUWEL-1",
+          "confidence" : 0.75
+        }
+      },
+      "ENG" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "ENG",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "ENG",
+          "confidence" : 0.95
+        }
+      },
+      "Welcome to" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Welcome to",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Welcome to\"",
+          "confidence" : 0.92
+        }
+      },
+      "Sample Bank" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Sample Bank",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Sample Bank\"",
+          "confidence" : 0.92
+        }
+      },
+      "Manage your money anywhere with our mobile app and don’t worry about security." : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Manage your money anywhere with our mobile app and don’t worry about security.",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Manage your money anywhere with our mobile app and don’t worry about security.\"",
+          "confidence" : 0.92
+        }
+      },
+      "OB-CUWEL-9" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "OB-CUWEL-9",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "OB-CUWEL-9",
+          "confidence" : 0.8
+        }
+      },
+      "Login Now" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        }
+      },
+      "Login now" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        }
+      },
+      "OB-CUWEL-11" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "OB-CUWEL-11",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "OB-CUWEL-11",
+          "confidence" : 0.8
+        }
+      },
+      "I am new" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "I am new",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"I am new\" OR label == \"I’m new\" OR label == \"I'm new\"",
+          "confidence" : 0.95
+        }
+      },
+      "Contact us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Contact us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Contact us\"",
+          "confidence" : 0.92
+        }
+      },
+      "FAQ’s" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "FAQ’s",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"FAQ’s\"",
+          "confidence" : 0.92
+        }
+      },
+      "More" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "More",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"More\"",
+          "confidence" : 0.92
+        }
+      },
+      "All Rights Reserved" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "All Rights Reserved",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "All Rights Reserved",
+          "confidence" : 0.95
+        }
+      },
+      "Login with VNeID" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login with VNeID",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login with VNeID",
+          "confidence" : 0.9
+        }
+      },
+      "Version 1.0.0" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Version 1.0.0",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "PreLoginHomeScreen" : {
+    "name" : "PreLoginHomeScreen",
+    "fingerprints" : [ "a544e1c6", "1fc282ad" ],
+    "elements" : {
+      "ENG" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "ENG",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "ENG",
+          "confidence" : 0.95
+        }
+      },
+      "Welcome to" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Welcome to",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Welcome to\"",
+          "confidence" : 0.92
+        }
+      },
+      "Sample Bank" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Sample Bank",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Sample Bank\"",
+          "confidence" : 0.92
+        }
+      },
+      "Login Now" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        }
+      },
+      "Login now" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        }
+      },
+      "I am new" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "I am new",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"I am new\" OR label == \"I’m new\" OR label == \"I'm new\"",
+          "confidence" : 0.92
+        }
+      },
+      "Contact us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Contact us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Contact us\"",
+          "confidence" : 0.92
+        }
+      },
+      "FAQxe2x80x99s" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "FAQxe2x80x99s",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"FAQxe2x80x99s\"",
+          "confidence" : 0.92
+        }
+      },
+      "More" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "More",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"More\"",
+          "confidence" : 0.92
+        }
+      },
+      "Light" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Light",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Light",
+          "confidence" : 0.95
+        }
+      },
+      "Version 1.0.0" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Version 1.0.0",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Version 1.0.0\"",
+          "confidence" : 0.92
+        }
+      },
+      "Manage your money anywhere with our mobile app and don’t worry about security." : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Manage your money anywhere with our mobile app and don’t worry about security.",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Manage your money anywhere with our mobile app and don’t worry about security.\"",
+          "confidence" : 0.92
+        }
+      },
+      "All Rights Reserved" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "All Rights Reserved",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"All Rights Reserved\"",
+          "confidence" : 0.92
+        }
+      }
+    }
+  },
+  "ContactUsScreen" : {
+    "name" : "ContactUsScreen",
+    "fingerprints" : [ "0f79d30a" ],
+    "elements" : {
+      "Contact us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Contact us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeStaticText[@label='Contact us']",
+          "confidence" : 0.88
+        }
+      },
+      "Call us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Call us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeStaticText[@label='Call us']",
+          "confidence" : 0.88
+        }
+      },
+      "Email us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Email us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeStaticText[@label='Email us']",
+          "confidence" : 0.88
+        }
+      },
+      "Website" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Website",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeStaticText[@label='Website']",
+          "confidence" : 0.88
+        }
+      },
+      "Headquarter" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Headquarter",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeStaticText[@label='Headquarter']",
+          "confidence" : 0.88
+        }
+      },
+      "1800 6166" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "1800 6166",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "ios_predicate",
+          "value" : "label CONTAINS '1800' AND label CONTAINS '6166'",
+          "confidence" : 0.9
+        }
+      },
+      "support@samplebank.vn" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "support@samplebank.vn",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeImage[contains(@label,'support@samplebank.vn')]",
+          "confidence" : 0.93
+        }
+      },
+      "www.samplebank.vn" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "www.samplebank.vn",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeImage[contains(@label,'samplebank.vn')]",
+          "confidence" : 0.93
+        }
+      },
+      "headquarterAddress" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "25 Le Dai Hanh Street, Le Dai Hanh Ward, Hai Ba Trung District, Hanoi City, Vietnam.",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeImage[contains(@label,'Le Dai Hanh')]",
+          "confidence" : 0.93
+        }
+      },
+      "facebook" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "(//android.widget.FrameLayout[@resource-id=\"android:id/content\"]//android.widget.ImageView[@clickable='true' and not(@content-desc)])[3]",
+          "confidence" : 0.72
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "(//XCUIElementTypeImage[@accessible='true' and @width='48'])[1]",
+          "confidence" : 0.72
+        }
+      },
+      "youtube" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "(//android.widget.FrameLayout[@resource-id=\"android:id/content\"]//android.widget.ImageView[@clickable='true' and not(@content-desc)])[4]",
+          "confidence" : 0.72
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "(//XCUIElementTypeImage[@accessible='true' and @width='64'])[1]",
+          "confidence" : 0.90
+        }
+      },
+      "instagram" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "(//android.widget.FrameLayout[@resource-id=\"android:id/content\"]//android.widget.ImageView[@clickable='true' and not(@content-desc)])[5]",
+          "confidence" : 0.72
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "(//XCUIElementTypeImage[@accessible='true' and @width='48'])[2]",
+          "confidence" : 0.75
+        }
+      },
+      "xIcon" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "(//android.widget.FrameLayout[@resource-id=\"android:id/content\"]//android.widget.ImageView[@clickable='true' and not(@content-desc)])[6]",
+          "confidence" : 0.72
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "(//XCUIElementTypeImage[@accessible='true' and @width='48'])[3]",
+          "confidence" : 0.72
+        }
+      },
+      "Here to assist with your banking needs" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Here to assist with your banking needs",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Here to assist with your banking needs",
+          "confidence" : 0.95
+        }
+      },
+      "25 Le Dai Hanh Street, Le Dai Hanh Ward, Hai Ba Trung District, Hanoi City, Vietnam." : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "25 Le Dai Hanh Street, Le Dai Hanh Ward, Hai Ba Trung District, Hanoi City, Vietnam.",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "25 Le Dai Hanh Street, Le Dai Hanh Ward, Hai Ba Trung District, Hanoi City, Vietnam.",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "FaqsScreenNew" : {
+    "name" : "FaqsScreenNew",
+    "fingerprints" : [ "49224589", "1aa48ebf" ],
+    "elements" : {
+      "FAQ's" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "FAQ's",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"FAQ’s\" OR label == \"FAQ's\"",
+          "confidence" : 0.92
+        }
+      },
+      "Answers to all your banking needs" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Answers to all your banking needs",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Answers to all your banking needs",
+          "confidence" : 0.95
+        }
+      },
+      "Search" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[@resource-id='LG-LGFAQ-4' or @hint='Search']",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "LG-LGFAQ-4",
+          "confidence" : 0.95
+        }
+      },
+      "faqSearchInput" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//android.widget.EditText[@resource-id='LG-LGFAQ-4' or @hint='Search']",
+          "confidence" : 0.85
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeTextField[@name='LG-LGFAQ-4']",
+          "confidence" : 0.8
+        }
+      },
+      "General" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "General",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "LG-LGFAQ-5",
+          "confidence" : 0.95
+        }
+      },
+      "Accounts" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Accounts",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[@label=\"Accounts\" and @name=\"LG-LGFAQ-6\"]",
+          "confidence" : 0.9
+        }
+      },
+      "Loan" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Loan",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[@label=\"Loan\" and @name=\"LG-LGFAQ-6\"]",
+          "confidence" : 0.9
+        }
+      },
+      "Deposits" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Deposits",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[@label=\"Deposits\" and @name=\"LG-LGFAQ-6\"]",
+          "confidence" : 0.9
+        }
+      },
+      "faqResult1" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "(//*[@resource-id=\"LG-LGFAQ-8\"])[1]",
+          "confidence" : 0.75
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "(//XCUIElementTypeOther[@name='LG-LGFAQ-8'])[1]",
+          "confidence" : 0.85
+        }
+      },
+      "faqResult2" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "(//*[@resource-id=\"LG-LGFAQ-8\"])[2]",
+          "confidence" : 0.75
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "(//XCUIElementTypeOther[@name='LG-LGFAQ-8'])[2]",
+          "confidence" : 0.85
+        }
+      },
+      "How much money can I transfer per day to another bank via Super App?" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "How much money can I transfer per day to another bank via Super App?",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "How much money can I transfer per day to another bank via Super App?",
+          "confidence" : 0.95
+        }
+      },
+      "When using Super App and I need assistance, who should I contact?" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "When using Super App and I need assistance, who should I contact?",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "When using Super App and I need assistance, who should I contact?",
+          "confidence" : 0.95
+        }
+      },
+      "Which operating systems are supported by Super App?" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Which operating systems are supported by Super App?",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Which operating systems are supported by Super App?",
+          "confidence" : 0.95
+        }
+      },
+      "Do I have to pay any fees to register and use Super App?" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Do I have to pay any fees to register and use Super App?",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Do I have to pay any fees to register and use Super App?",
+          "confidence" : 0.95
+        }
+      },
+      "Can I use Super App on multiple mobile devices?" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Can I use Super App on multiple mobile devices?",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Can I use Super App on multiple mobile devices?",
+          "confidence" : 0.95
+        }
+      },
+      "Can I use Super App while abroad?" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Can I use Super App while abroad?",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Can I use Super App while abroad?",
+          "confidence" : 0.95
+        }
+      },
+      "If I change my phone number, can I continue using Super App?" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "If I change my phone number, can I continue using Super App?",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "If I change my phone number, can I continue using Super App?",
+          "confidence" : 0.95
+        }
+      },
+      "FAQ’s" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "FAQ’s",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"FAQ’s\" OR label == \"FAQ’s\"",
+          "confidence" : 0.92
+        }
+      },
+      "LG-LGFAQ-4" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "LG-LGFAQ-4",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "LG-LGFAQ-4",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "MorePopupScreen" : {
+    "name" : "MorePopupScreen",
+    "fingerprints" : [ "90aa08e8", "f907c989" ],
+    "elements" : {
+      "More" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "More",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "More",
+          "confidence" : 0.95
+        }
+      },
+      "Exchange Rate" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Exchange Rate",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeImage[@label='Exchange Rate']",
+          "confidence" : 0.8
+        }
+      },
+      "Calculator" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Calculator",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeImage[@label='Calculator']",
+          "confidence" : 0.8
+        }
+      },
+      "Locate Us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Locate Us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeImage[@label='Locate Us']",
+          "confidence" : 0.8
+        }
+      },
+      "About us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "About us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeImage[@label='About us']",
+          "confidence" : 0.8
+        }
+      },
+      "OB-CUWEL-37CK" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "OB-CUWEL-37CK",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "OB-CUWEL-37CK",
+          "confidence" : 0.85
+        }
+      }
+    }
+  },
+  "ExchangeRateScreen" : {
+    "name" : "ExchangeRateScreen",
+    "elements" : {
+      "search_input" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "LG-LGEXR-4",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "LG-LGEXR-4",
+          "confidence" : 0.85
+        }
+      },
+      "left_control" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[@resource-id='LG-LGEXR-11']//android.widget.ImageView",
+          "confidence" : 0.75
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[@name='LG-LGEXR-11']//XCUIElementTypeImage",
+          "confidence" : 0.7
+        }
+      },
+      "right_control" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[@resource-id='LG-LGEXR-12']//android.widget.ImageView",
+          "confidence" : 0.75
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[@name='LG-LGEXR-12']//XCUIElementTypeImage",
+          "confidence" : 0.7
+        }
+      },
+      "buy_tab" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@content-desc,'Buy') and contains(@content-desc,'Tab')]",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@label,'Buy')]",
+          "confidence" : 0.85
+        }
+      },
+      "sell_tab" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@content-desc,'Sell') and contains(@content-desc,'Tab')]",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@label,'Sell')]",
+          "confidence" : 0.85
+        }
+      },
+      "buy_tab_selected" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@content-desc,'Buy') and @selected='true']",
+          "confidence" : 0.85
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeOther[@name='LG-LGEXR-140']",
+          "confidence" : 0.9
+        }
+      },
+      "sell_tab_selected" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@content-desc,'Sell') and @selected='true']",
+          "confidence" : 0.85
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeOther[@name='LG-LGEXR-141']",
+          "confidence" : 0.9
+        }
+      },
+      "active_edit_text" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//android.widget.EditText",
+          "confidence" : 0.8
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeTextField",
+          "confidence" : 0.75
+        }
+      }
+    }
+  },
+  "CalculatorScreen" : {
+    "name" : "CalculatorScreen",
+    "elements" : {
+      "savings_tab" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@content-desc,'Savings') and contains(@content-desc,'Tab')]",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@label,'Savings')]",
+          "confidence" : 0.85
+        }
+      },
+      "loans_tab" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@content-desc,'Loans') and contains(@content-desc,'Tab')]",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@label,'Loans')]",
+          "confidence" : 0.85
+        }
+      },
+      "reset_btn" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Reset",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == 'Reset'",
+          "confidence" : 0.9
+        }
+      },
+      "calculate_btn" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Calculate",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == 'Calculate'",
+          "confidence" : 0.9
+        }
+      }
+    }
+  },
+  "LocateUsScreen" : {
+    "name" : "LocateUsScreen",
+    "elements" : {
+      "search_input" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Search",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Search",
+          "confidence" : 0.9
+        }
+      },
+      "active_edit_text" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//android.widget.EditText",
+          "confidence" : 0.8
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeTextField",
+          "confidence" : 0.75
+        }
+      },
+      "filter_all" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "All",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "All",
+          "confidence" : 0.9
+        }
+      },
+      "filter_kiosk" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Kiosk",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Kiosk",
+          "confidence" : 0.9
+        }
+      },
+      "filter_branch" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Branch",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Branch",
+          "confidence" : 0.9
+        }
+      }
+    }
+  },
+  "OnboardingWelcomeScreen" : {
+    "name" : "OnboardingWelcomeScreen",
+    "fingerprints" : [ "21363a51" ],
+    "elements" : {
+      "ENG" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "ENG",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "ENG",
+          "confidence" : 0.95
+        }
+      },
+      "English (UK)" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "English (UK)",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "English (UK)",
+          "confidence" : 0.7
+        }
+      },
+      "Tiếng Việt" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Tiếng Việt",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Tiếng Việt",
+          "confidence" : 0.7
+        }
+      },
+      "VIE" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "VIE",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "VIE",
+          "confidence" : 0.95
+        }
+      },
+      "I am new" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "I am new",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"I am new\" OR label == \"I’m new\" OR label == \"I'm new\"",
+          "confidence" : 0.92
+        }
+      },
+      "Login Now" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login Now",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login Now",
+          "confidence" : 0.95
+        }
+      },
+      "Login now" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        }
+      },
+      "Welcome to" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Welcome to",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Welcome to\"",
+          "confidence" : 0.92
+        }
+      },
+      "Sample Bank" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Sample Bank",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Sample Bank\"",
+          "confidence" : 0.92
+        }
+      },
+      "Contact us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Contact us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Contact us",
+          "confidence" : 0.95
+        }
+      },
+      "FAQ's" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "FAQ's",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"FAQ’s\" OR label == \"FAQ's\"",
+          "confidence" : 0.92
+        }
+      },
+      "More" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "More",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "More",
+          "confidence" : 0.95
+        }
+      },
+      "Back" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Back",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Back",
+          "confidence" : 0.95
+        }
+      },
+      "Chatbot AI" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Chatbot AI",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Chatbot AI",
+          "confidence" : 0.95
+        }
+      },
+      "Open a New account" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "[<'OB-CUGET-5'>]CK1",
+          "confidence" : 0.97
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@label,'Open a') and contains(@label,'New account')]",
+          "confidence" : 0.88
+        }
+      },
+      "Apply for a Credit card" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Apply for a\nCredit card",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Apply for a\nCredit card",
+          "confidence" : 0.95
+        }
+      },
+      "Apply for Unsecured lending" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Apply for\nUnsecured lending",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Apply for\nUnsecured lending",
+          "confidence" : 0.95
+        }
+      },
+      "Apply for a Mortgage" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Apply for a\nMortgage",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Apply for a\nMortgage",
+          "confidence" : 0.95
+        }
+      },
+      "Let's set you up" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[@content-desc=\"Let’s set you up\" or @content-desc=\"Let's set you up\" or @text=\"Let’s set you up\" or @text=\"Let's set you up\"]",
+          "confidence" : 0.85
+        }
+      },
+      "Already have an account" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Already have an account",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Already have an account",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "OnboardingFlowScreen" : {
+    "name" : "OnboardingFlowScreen",
+    "fingerprints" : [ "d0942d19" ],
+    "elements" : {
+      "textPhoneInput" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "[<'OB-CUPNS-5'>]CK1_base",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "name == \"[<'OB-CUPNS-5'>]CK1_base\"",
+          "confidence" : 0.97
+        }
+      },
+      "termAndConditionCheckbox" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "[<'OB-CUPNS-6'>]CK3",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "name == \"[<'OB-CUPNS-6'>]CK3\"",
+          "confidence" : 0.95
+        }
+      },
+      "Continue" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Continue",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Continue",
+          "confidence" : 0.95
+        }
+      },
+      "Send message" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Send message",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Send message",
+          "confidence" : 0.95
+        }
+      },
+      "Phone number" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Phone number",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Phone number",
+          "confidence" : 0.95
+        }
+      },
+      "Terms & conditions" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Terms & conditions",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "label == \"Terms & conditions\"",
+          "confidence" : 0.92
+        }
+      },
+      "Invalid input information, please try again" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Invalid input information, please try again",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Invalid input information, please try again",
+          "confidence" : 0.95
+        }
+      },
+      "Verify your number" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Verify your number",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Verify your number",
+          "confidence" : 0.95
+        }
+      },
+      "Verified!!" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Verified!!",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Verified!!",
+          "confidence" : 0.95
+        }
+      },
+      "Not verified!!" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Not verified!!",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Not verified!!",
+          "confidence" : 0.95
+        }
+      },
+      "Use different" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Use different",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Use different",
+          "confidence" : 0.95
+        }
+      },
+      "Resend" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Resend",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Resend",
+          "confidence" : 0.95
+        }
+      },
+      "Login now" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login now",
+          "confidence" : 0.95
+        }
+      },
+      "Scrim" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Scrim",
+          "confidence" : 0.9
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Scrim",
+          "confidence" : 0.9
+        }
+      },
+      "Terms &amp; Conditions" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Terms &amp; Conditions",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Terms &amp; Conditions",
+          "confidence" : 0.95
+        }
+      },
+      "termsCloseBtn" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "OB-CUPNS-11CK",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "OB-CUPNS-11CK",
+          "confidence" : 0.75
+        }
+      },
+      "verifyNumberIcon" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "OB-CUPNS-18CK",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "OB-CUPNS-18CK",
+          "confidence" : 0.75
+        }
+      },
+      "smsComposeField" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//android.widget.EditText[contains(@resource-id,'compose_message_text')]|//android.widget.EditText[@hint='Text message']|//android.widget.EditText",
+          "confidence" : 0.8
+        }
+      },
+      "messagesAppHeader" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "com.google.android.apps.messaging:id/product_name",
+          "confidence" : 0.9
+        }
+      },
+      "Link with VNeID" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Link with VNeID",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Link with VNeID",
+          "confidence" : 0.95
+        }
+      },
+      "Super secure verification in seconds!!" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Super secure verification in seconds!!",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Super secure verification in seconds!!",
+          "confidence" : 0.95
+        }
+      },
+      "Fastest" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Fastest",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Fastest",
+          "confidence" : 0.95
+        }
+      },
+      "Use citizen ID" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Use citizen ID",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Use citizen ID",
+          "confidence" : 0.95
+        }
+      },
+      "Enter your citizen ID to continue" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Enter your citizen ID to continue",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Enter your citizen ID to continue",
+          "confidence" : 0.95
+        }
+      },
+      "Citizen ID already linked" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Citizen ID already linked",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Citizen ID already linked",
+          "confidence" : 0.95
+        }
+      },
+      "Login Now" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login Now",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login Now",
+          "confidence" : 0.95
+        }
+      },
+      "Cancel" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Cancel",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Cancel",
+          "confidence" : 0.95
+        }
+      },
+      "Please visit branch" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Please visit branch",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Please visit branch",
+          "confidence" : 0.95
+        }
+      },
+      "Find a branch" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Find a branch",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Find a branch",
+          "confidence" : 0.95
+        }
+      },
+      "Done" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Done",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Done",
+          "confidence" : 0.95
+        }
+      },
+      "Something's not right" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Something's not right",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Something's not right",
+          "confidence" : 0.95
+        }
+      },
+      "Try again" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Try again",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Try again",
+          "confidence" : 0.95
+        }
+      },
+      "Something went wrong" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Something went wrong",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Something went wrong",
+          "confidence" : 0.95
+        }
+      },
+      "You're being redirected to VNeID" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "You're being redirected to VNeID",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "You're being redirected to VNeID",
+          "confidence" : 0.95
+        }
+      },
+      "Proceed" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Proceed",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Proceed",
+          "confidence" : 0.95
+        }
+      },
+      "citizenIDInput" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "OB-CULWV-5_base",
+          "confidence" : 0.92
+        }
+      },
+      "linkBtn" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "Link",
+          "confidence" : 0.92
+        }
+      },
+      "bankSecureInfoText" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@content-desc, 'SB will use')]",
+          "confidence" : 0.75
+        }
+      },
+      "citizenIDErrorText" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "OB-CULWV-5_helperText",
+          "confidence" : 0.92
+        }
+      },
+      "continueBtnStartTakingPhoto" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "continueBtnStartTakingPhoto",
+          "confidence" : 0.92
+        }
+      },
+      "startFaceScanBtn" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "startFaceScanBtn",
+          "confidence" : 0.92
+        }
+      },
+      "confirmBtnScreenConfirm" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "confirmBtnScreenConfirm",
+          "confidence" : 0.92
+        }
+      },
+      "professionSelect" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "professionSelect",
+          "confidence" : 0.92
+        }
+      },
+      "professionFirstItem" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "professionFirstItem",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "(//XCUIElementTypeCell)[1]",
+          "confidence" : 0.65
+        }
+      },
+      "confirmBtnProfession" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "confirmBtnProfession",
+          "confidence" : 0.92
+        }
+      },
+      "selectAccountTypeBtn" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "selectAccountTypeBtn",
+          "confidence" : 0.92
+        }
+      },
+      "selectCardTypeBtn" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "selectCardTypeBtn",
+          "confidence" : 0.92
+        }
+      },
+      "applyNowBtn" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "applyNowBtn",
+          "confidence" : 0.92
+        }
+      },
+      "continueBtnTAndC" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "continueBtnTAndC",
+          "confidence" : 0.92
+        }
+      },
+      "emailInput" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "emailInput",
+          "confidence" : 0.92
+        }
+      },
+      "submitBtn" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "submitBtn",
+          "confidence" : 0.92
+        }
+      },
+      "cardImage" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "cardImage",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "xpath",
+          "value" : "//XCUIElementTypeImage[@visible='true']",
+          "confidence" : 0.6
+        }
+      },
+      "allSetText" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "allSetText",
+          "confidence" : 0.92
+        }
+      }
+    }
+  },
+  "AboutUsExternalScreen" : {
+    "name" : "AboutUsExternalScreen",
+    "fingerprints" : [ "f7d16daa" ],
+    "elements" : {
+      "About Us" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "About Us",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "About Us",
+          "confidence" : 0.95
+        }
+      },
+      "SB Introduction" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "SB Introduction",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "SB Introduction",
+          "confidence" : 0.95
+        }
+      },
+      "Home" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Home",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Home",
+          "confidence" : 0.95
+        }
+      },
+      "|" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "|",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "|",
+          "confidence" : 0.95
+        }
+      },
+      "ShareButton" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "ShareButton",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "ShareButton",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "LoginWithVNeIDEntryScreen" : {
+    "name" : "LoginWithVNeIDEntryScreen",
+    "fingerprints" : [ "fdbc039f" ],
+    "elements" : {
+      "Vui lòng nhập thông tin đăng nhập để tiếp tục" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Vui lòng nhập thông tin đăng nhập để tiếp tục",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Vui lòng nhập thông tin đăng nhập để tiếp tục",
+          "confidence" : 0.95
+        }
+      },
+      "Mật khẩu" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Mật khẩu",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Mật khẩu",
+          "confidence" : 0.95
+        }
+      },
+      "Nhập mật khẩu" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[@hint='Nhập mật khẩu']",
+          "confidence" : 0.66
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "value == \"Nhập mật khẩu\"",
+          "confidence" : 0.66
+        }
+      },
+      "Đăng nhập" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Đăng nhập",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Đăng nhập",
+          "confidence" : 0.95
+        }
+      },
+      "Quên mật khẩu" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Quên mật khẩu",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Quên mật khẩu",
+          "confidence" : 0.95
+        }
+      },
+      "Tài khoản đã được định danh điện tử?  Kích hoạt" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Tài khoản đã được định danh điện tử?  Kích hoạt",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Tài khoản đã được định danh điện tử?  Kích hoạt",
+          "confidence" : 0.95
+        }
+      },
+      "Hướng dẫn \nsử dụng" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Hướng dẫn \nsử dụng",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Hướng dẫn \nsử dụng",
+          "confidence" : 0.95
+        }
+      },
+      "Câu hỏi \nthường gặp" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Câu hỏi \nthường gặp",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Câu hỏi \nthường gặp",
+          "confidence" : 0.95
+        }
+      },
+      "Hotline \nhỗ trợ" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Hotline \nhỗ trợ",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Hotline \nhỗ trợ",
+          "confidence" : 0.95
+        }
+      },
+      "Chính sách quyền riêng tư" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.95
+        }
+      },
+      "Phiên bản 2.2.7" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Phiên bản 2.2.7",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Phiên bản 2.2.7",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "VNeIDLoginReadyScreen" : {
+    "name" : "VNeIDLoginReadyScreen",
+    "fingerprints" : [ "07c96461" ],
+    "elements" : {
+      "Vui lòng nhập thông tin đăng nhập để tiếp tục" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Vui lòng nhập thông tin đăng nhập để tiếp tục",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Vui lòng nhập thông tin đăng nhập để tiếp tục",
+          "confidence" : 0.95
+        }
+      },
+      "NGUYỄN TRỌNG HÙNG" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "NGUYỄN TRỌNG HÙNG",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "NGUYỄN TRỌNG HÙNG",
+          "confidence" : 0.95
+        }
+      },
+      "00********30" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "00********30",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "00********30",
+          "confidence" : 0.95
+        }
+      },
+      "Mật khẩu" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Mật khẩu",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Mật khẩu",
+          "confidence" : 0.95
+        }
+      },
+      "Nhập mật khẩu" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[@hint='Nhập mật khẩu']",
+          "confidence" : 0.66
+        },
+        "ios" : {
+          "strategy" : "iOSNsPredicateString",
+          "value" : "value == \"Nhập mật khẩu\"",
+          "confidence" : 0.66
+        }
+      },
+      "Đăng nhập" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Đăng nhập",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Đăng nhập",
+          "confidence" : 0.95
+        }
+      },
+      "Quên mật khẩu" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Quên mật khẩu",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Quên mật khẩu",
+          "confidence" : 0.95
+        }
+      },
+      "Đổi tài khoản" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Đổi tài khoản",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Đổi tài khoản \uDB81\uDC53",
+          "confidence" : 0.95
+        }
+      },
+      "Hướng dẫn \nsử dụng" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Hướng dẫn \nsử dụng",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Hướng dẫn \nsử dụng",
+          "confidence" : 0.95
+        }
+      },
+      "Câu hỏi \nthường gặp" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Câu hỏi \nthường gặp",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Câu hỏi \nthường gặp",
+          "confidence" : 0.95
+        }
+      },
+      "Hotline \nhỗ trợ" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Hotline \nhỗ trợ",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Hotline \nhỗ trợ",
+          "confidence" : 0.95
+        }
+      },
+      "Chính sách quyền riêng tư" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.95
+        }
+      },
+      "Phiên bản 2.2.7" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Phiên bản 2.2.7",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Phiên bản 2.2.7",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "VNeIDPrivacyEntryScreen" : {
+    "name" : "VNeIDPrivacyEntryScreen",
+    "fingerprints" : [ "62de95d8" ],
+    "elements" : {
+      "Chính sách quyền riêng tư" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.95
+        }
+      },
+      "Ứng dụng VNeID áp dụng cho Công dân Việt Nam." : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Ứng dụng VNeID áp dụng cho Công dân Việt Nam.",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Ứng dụng VNeID áp dụng cho Công dân Việt Nam.",
+          "confidence" : 0.95
+        }
+      },
+      "1.Bảo vệ sự riêng tư và bản quyền" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "1.Bảo vệ sự riêng tư và bản quyền",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "1.Bảo vệ sự riêng tư và bản quyền",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "VNeIDTermsBaselineScreen" : {
+    "name" : "VNeIDTermsBaselineScreen",
+    "fingerprints" : [ "a5209edf" ],
+    "elements" : {
+      "Chính sách quyền riêng tư" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.95
+        }
+      },
+      "Ứng dụng VNeID áp dụng cho Công dân Việt Nam." : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Ứng dụng VNeID áp dụng cho Công dân Việt Nam.",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Ứng dụng VNeID áp dụng cho Công dân Việt Nam.",
+          "confidence" : 0.95
+        }
+      },
+      "1.Bảo vệ sự riêng tư và bản quyền" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "1.Bảo vệ sự riêng tư và bản quyền",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "1.Bảo vệ sự riêng tư và bản quyền",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "VNeIDTermsAfterSwipeScreen" : {
+    "name" : "VNeIDTermsAfterSwipeScreen",
+    "fingerprints" : [ "1b2e04ea" ],
+    "elements" : {
+      "Chính sách quyền riêng tư" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Chính sách quyền riêng tư",
+          "confidence" : 0.95
+        }
+      },
+      "Ứng dụng VNeID áp dụng cho Công dân Việt Nam." : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Ứng dụng VNeID áp dụng cho Công dân Việt Nam.",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Ứng dụng VNeID áp dụng cho Công dân Việt Nam.",
+          "confidence" : 0.95
+        }
+      },
+      "1.Bảo vệ sự riêng tư và bản quyền" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "1.Bảo vệ sự riêng tư và bản quyền",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "1.Bảo vệ sự riêng tư và bản quyền",
+          "confidence" : 0.95
+        }
+      },
+      "2.Quyền truy cập" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "2.Quyền truy cập",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "2.Quyền truy cập",
+          "confidence" : 0.95
+        }
+      },
+      "(1) Truy cập vào Internet từ thiết bị người dùng" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "(1) Truy cập vào Internet từ thiết bị người dùng",
+          "confidence" : 0.7
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "(1) Truy cập vào Internet từ thiết bị người dùng",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "LoginOptionsScreen" : {
+    "name" : "LoginOptionsScreen",
+    "fingerprints" : [ "760a6d3f" ],
+    "elements" : {
+      "Login" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "Login",
+          "confidence" : 0.95
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Login",
+          "confidence" : 0.95
+        }
+      },
+      "OB-CUWEL-26CK" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "OB-CUWEL-26CK",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "OB-CUWEL-26CK",
+          "confidence" : 0.95
+        }
+      },
+      "[<'OB-CUWEL-24'>]CK2" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "[<'OB-CUWEL-24'>]CK2",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "[<'OB-CUWEL-24'>]CK2",
+          "confidence" : 0.95
+        }
+      },
+      "ck1_normal" : {
+        "android" : {
+          "strategy" : "accessibility id",
+          "value" : "ck1_normal",
+          "confidence" : 0.85
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "ck1_normal",
+          "confidence" : 0.95
+        }
+      },
+      "[<'OB-CUWEL-25'>]CK2" : {
+        "android" : {
+          "strategy" : "id",
+          "value" : "[<'OB-CUWEL-25'>]CK2",
+          "confidence" : 0.92
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "[<'OB-CUWEL-25'>]CK2",
+          "confidence" : 0.95
+        }
+      }
+    }
+  },
+  "ZaloOfficialAccountScreen" : {
+    "name" : "ZaloOfficialAccountScreen",
+    "fingerprints" : [ "4f59f782" ],
+    "elements" : {
+      "bank_official_account_name" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[@content-desc='Ngân hàng TMCP Quốc Dân' or contains(@text,'Ngân hàng TMCP Quốc Dân')]",
+          "confidence" : 0.6
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Ngân hàng TMCP Quốc Dân",
+          "confidence" : 0.95
+        }
+      },
+      "verified_badge" : {
+        "android" : {
+          "strategy" : "xpath",
+          "value" : "//*[contains(@content-desc,'Official') or contains(@content-desc,'official') or contains(@content-desc,'verified')]",
+          "confidence" : 0.5
+        },
+        "ios" : {
+          "strategy" : "accessibility id",
+          "value" : "Tài chính & Ngân hàng",
+          "confidence" : 0.85
+        }
+      }
+    }
+  }
+}

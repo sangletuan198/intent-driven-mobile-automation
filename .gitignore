@@ -1,0 +1,30 @@
+# Binaries and build
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+dependency-reduced-pom.xml
+
+# Test outputs
+test-output/
+surefire-reports/
+
+# Credentials & secrets
+*.env
+*.key
+*.pem
+browserstack.yml

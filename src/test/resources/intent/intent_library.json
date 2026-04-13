@@ -1,0 +1,2583 @@
+{
+  "user đăng nhập thành công" : {
+    "steps" : [ {
+      "action" : "input",
+      "target" : "Username input",
+      "value" : "<username>"
+    }, {
+      "action" : "input",
+      "target" : "Password input",
+      "value" : "<password>"
+    }, {
+      "action" : "tap",
+      "target" : "Login button"
+    }, {
+      "action" : "verify",
+      "target" : "Home screen"
+    } ]
+  },
+  "user đăng ký thành công" : {
+    "steps" : [ {
+      "action" : "tap",
+      "target" : "Register button"
+    }, {
+      "action" : "input",
+      "target" : "Phone input",
+      "value" : "<phone>"
+    }, {
+      "action" : "tap",
+      "target" : "Continue button"
+    }, {
+      "action" : "verify",
+      "target" : "OTP screen"
+    } ]
+  },
+  "display UI Pre-Login với customer" : {
+    "aliases" : [ "verify pre-login screen", "confirm pre-login home is visible" ],
+    "steps" : [ {
+      "action" : "verify",
+      "target" : "Login Now"
+    }, {
+      "action" : "verify",
+      "target" : "I am new"
+    }, {
+      "action" : "verify",
+      "target" : "Contact us"
+    }, {
+      "action" : "verify",
+      "target" : "FAQ’s",
+      "aliases" : [ "FAQ's", "FAQs" ]
+    }, {
+      "action" : "verify",
+      "target" : "More"
+    } ],
+    "screen_name" : "PreLoginScreen"
+  },
+  "verify pre-login login options sheet" : {
+    "aliases" : [ "confirm pre-login login options are visible" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.tap_login_now"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.login_options_visible",
+      "value" : "Pre-login login options should show Digital Banking and Login with VNeID"
+    } ]
+  },
+  "verify pre-login vneid login screen" : {
+    "aliases" : [ "confirm pre-login vneid login screen is visible" ],
+    "screen_name" : "PreLoginScreen",
+    "steps" : [ {
+      "action" : "verify",
+      "target" : "Login Now"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.tap_login_now"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.login_options_visible",
+      "value" : "[checkpoint] Pre-login login options should be visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.tap_login_with_vneid"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.vneid_login_screen_visible",
+      "value" : "VNeID login screen should be displayed from pre-login"
+    } ]
+  },
+  "display UI Pre-Login with customer" : {
+    "steps" : [ {
+      "action" : "verify",
+      "target" : "Login Now"
+    }, {
+      "action" : "verify",
+      "target" : "I am new"
+    }, {
+      "action" : "verify",
+      "target" : "Contact us"
+    }, {
+      "action" : "verify",
+      "target" : "FAQ’s",
+      "aliases" : [ "FAQ's", "FAQs" ]
+    }, {
+      "action" : "verify",
+      "target" : "More"
+    } ],
+    "screen_name" : "PreLoginScreen"
+  },
+  "verify onboarding get started screen" : {
+    "aliases" : [ "confirm onboarding get started is visible", "Kiểm tra màn hình 'Let's set you up'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.click_i_am_new"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.get_started.screen_visible",
+      "value" : "Get Started screen should be displayed"
+    } ]
+  },
+  "verify onboarding phone number screen" : {
+    "aliases" : [ "confirm onboarding phone number is visible", "Kiểm tra màn hình 'Phone number'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.click_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.click_open_new_account"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.phone_number.screen_visible",
+      "value" : "Phone Number screen should be displayed"
+    } ]
+  },
+  "verify onboarding invalid phone number error" : {
+    "aliases" : [ "confirm onboarding invalid phone shows error", "Kiểm tra màn hình Invalid input Phone number'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.click_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.click_open_new_account"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_phone_number",
+      "value" : "000000000"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.accept_terms"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_continue_phone_number"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.invalid_phone_number_error_visible",
+      "value" : "Invalid phone number error should be displayed"
+    } ]
+  },
+  "verify onboarding verify your number popup" : {
+    "aliases" : [ "confirm onboarding verify-your-number prompt is visible", "Kiểm tra màn hình 'Verify your number'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.click_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.click_open_new_account"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_phone_number",
+      "value" : "0362885299"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.accept_terms"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_continue_phone_number"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.verify_number.popup_visible",
+      "value" : "Verify Your Number popup should be displayed"
+    } ]
+  },
+  "verify onboarding existing phone popup" : {
+    "aliases" : [ "confirm onboarding existing-phone prompt is visible", "Kiểm tra pop-up 'Phone number already exist'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.click_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.click_open_new_account"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_phone_number",
+      "value" : "0923074715"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.accept_terms"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_continue_phone_number"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.existing_phone.popup_visible",
+      "value" : "Existing phone popup should be displayed"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.dismiss_existing_phone_popup"
+    } ]
+  },
+  "verify onboarding terms and conditions sheet" : {
+    "aliases" : [ "confirm onboarding terms sheet is visible", "Kiểm tra màn hình 'Terms and conditions'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.click_i_am_new"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.get_started.screen_visible",
+      "value" : "[checkpoint] Get Started screen visible"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.click_open_new_account"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.phone_number.screen_visible",
+      "value" : "[checkpoint] Phone number screen visible"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.open_terms_and_conditions"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.terms_and_conditions.sheet_visible",
+      "value" : "Terms and Conditions sheet should be displayed"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.close_terms_and_conditions"
+    } ]
+  },
+  "verify onboarding sms message screen" : {
+    "aliases" : [ "confirm onboarding sms handoff is visible", "Kiểm tra màn hình 'SMS message'", "Kiểm tra Onboarding với thiết bị Tablet không có sim", "Kiểm tra hệ thống xử lý timeout 3 phút ở màn Gửi tin nhắn SMS banking" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.phone_number.screen_visible",
+      "value" : "[checkpoint] Phone number screen visible"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.reach_sms_handoff_screen"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.sms_message.screen_visible",
+      "value" : "SMS message screen should be displayed"
+    } ]
+  },
+  "verify onboarding verified and identity verification flow" : {
+    "aliases" : [ "confirm onboarding phone verification reaches identity verification", "Kiểm tra màn hình 'Verify your identity'", "Kiểm tra màn hình 'Verified!!'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.phone_number.screen_visible",
+      "value" : "[checkpoint] Phone number screen visible"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.complete_phone_verification_successfully"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.verified.screen_visible",
+      "value" : "Verified screen should be displayed"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_continue_on_verified_screen"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.identity_verification.screen_visible",
+      "value" : "Identity Verification screen should be displayed"
+    } ]
+  },
+  "verify onboarding not verified screen" : {
+    "aliases" : [ "confirm onboarding not-verified state is visible", "Kiểm tra màn hình 'Not verified!!'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.complete_phone_verification_unsuccessfully"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.not_verified.screen_visible",
+      "value" : "Not Verified screen should be displayed"
+    } ]
+  },
+  "verify onboarding link with vneid screen interactions" : {
+    "aliases" : [ "confirm onboarding identity-link screen is ready", "Kiểm tra màn hình 'Link with VneID'", "Kiểm tra nhập CitizenID hợp lệ 12 số (1 cif)", "Kiểm tra nhập CitizenID hợp lệ 12 số (có  2 cif)" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.complete_phone_verification_successfully"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_use_citizen_id_option"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.link_with_vneid.screen_visible",
+      "value" : "Link with VNeID screen should be displayed"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_citizen_id_input"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.keyboard_visible",
+      "value" : "Numeric keyboard should be displayed on Link with VNeID screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_citizen_id",
+      "value" : "001234567890"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.link_button_enabled",
+      "value" : "Link button should be enabled after entering valid Citizen ID"
+    } ]
+  },
+  "verify onboarding invalid citizen id error" : {
+    "aliases" : [ "confirm onboarding invalid citizen id shows error", "Kiểm tra màn hình Error CitizenID" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.complete_phone_verification_successfully"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_use_citizen_id_option"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_citizen_id_input"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_citizen_id",
+      "value" : "12345"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_link_button_force"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.citizen_id_error_visible",
+      "value" : "Citizen ID error should be displayed"
+    } ]
+  },
+  "verify onboarding redirected to vneid popup" : {
+    "aliases" : [ "Kiểm tra pop-up 'You're being redirected to VneID'" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "onboarding.redirected_to_vneid.popup_visible",
+      "value" : "Redirected to VNeID popup should be displayed"
+    } ]
+  },
+  "verify onboarding redirected to vneid popup using file onboarding_021_vneid_cid.csv" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.input_citizen_id_from_file",
+      "value" : "onboarding_021_vneid_cid.csv"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_link_button"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.redirected_to_vneid.popup_visible",
+      "value" : "Redirected to VNeID popup should be displayed"
+    } ]
+  },
+  "verify onboarding redirect proceed flow to vneid app using file onboarding_021_vneid_cid.csv" : {
+    "aliases" : [ "complete onboarding redirect handoff to vneid using file onboarding_021_vneid_cid.csv" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.input_citizen_id_from_file",
+      "value" : "onboarding_021_vneid_cid.csv"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_link_button"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.redirected_to_vneid.popup_visible",
+      "value" : "Redirected to VNeID popup should be displayed"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_proceed_redirect_popup"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.vneid_app.screen_visible",
+      "value" : "VNeID app screen should be displayed after proceeding"
+    } ]
+  },
+  "verify onboarding vneid app screen" : {
+    "aliases" : [ "Kiểm tra màn hình app 'VNeID'" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "onboarding.vneid_app.screen_visible",
+      "value" : "VNeID app screen should be displayed"
+    } ]
+  },
+  "verify onboarding link response popup Citizen ID already linked using file onboarding_017_existing_cid.csv" : {
+    "aliases" : [ "confirm onboarding identity-link response Citizen ID already linked using file onboarding_017_existing_cid.csv", "Kiểm tra Pop-up Existing CitizenID" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.input_citizen_id_from_file",
+      "value" : "onboarding_017_existing_cid.csv"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_link_button"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.citizen_id_already_linked.popup_visible",
+      "value" : "Citizen ID already linked popup should be displayed"
+    } ]
+  },
+  "verify onboarding link response popup Please visit branch using file onboarding_018_multi_cif.csv" : {
+    "aliases" : [ "confirm onboarding identity-link response Please visit branch using file onboarding_018_multi_cif.csv", "Kiểm tra Alert modal 'Please visit branch'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.input_citizen_id_from_file",
+      "value" : "onboarding_018_multi_cif.csv"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_link_button"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.please_visit_branch.popup_visible",
+      "value" : "Please visit branch popup should be displayed"
+    } ]
+  },
+  "verify onboarding link response popup Something's not right using file onboarding_019_mismatch_cid.csv" : {
+    "aliases" : [ "confirm onboarding identity-link response Something's not right using file onboarding_019_mismatch_cid.csv", "Kiểm tra Alert modal 'Something's not right'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.input_citizen_id_from_file",
+      "value" : "onboarding_019_mismatch_cid.csv"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_link_button"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.something_not_right.popup_visible",
+      "value" : "Something's not right popup should be displayed"
+    } ]
+  },
+  "verify onboarding link response popup Something went wrong using file onboarding_020_locked_cid.csv" : {
+    "aliases" : [ "confirm onboarding identity-link response Something went wrong using file onboarding_020_locked_cid.csv", "Kiểm tra Alert modal 'Something went wrong'" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.input_citizen_id_from_file",
+      "value" : "onboarding_020_locked_cid.csv"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_link_button"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.something_went_wrong.popup_visible",
+      "value" : "Something went wrong popup should be displayed"
+    } ]
+  },
+  "complete onboarding e2e using file onboarding-ntb_01_success.csv" : {
+    "aliases" : [ "complete onboarding registration using file onboarding-ntb_01_success.csv" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.complete_full_e2e_using_file",
+      "value" : "onboarding-ntb_01_success.csv"
+    } ]
+  },
+  "verify onboarding success using file onboarding-ntb_01_success.csv" : {
+    "aliases" : [ "confirm onboarding registration succeeds using file onboarding-ntb_01_success.csv" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "onboarding.success_visible_using_file",
+      "value" : "Onboarding should complete successfully using onboarding-ntb_01_success.csv"
+    } ]
+  },
+  "complete onboarding from face recognition stage using file onboarding-ntb_01_success.csv" : {
+    "aliases" : [ "complete onboarding from face-scan stage using file onboarding-ntb_01_success.csv" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.start_face_scan"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.confirm_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.confirm_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.choose_profession_first_item"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.confirm_profession"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.confirm_profession"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.select_account_and_card_types"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.accept_t_and_c_and_continue"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_email_from_file",
+      "value" : "onboarding-ntb_01_success.csv"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.submit_application"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.success_visible_using_file",
+      "value" : "Onboarding should complete successfully from face recognition stage"
+    } ]
+  },
+  "prepare onboarding language uk" : {
+    "aliases" : [ "prepare onboarding in english" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.set_language",
+      "value" : "uk"
+    } ]
+  },
+  "prepare onboarding link with vneid stage" : {
+    "aliases" : [ "prepare onboarding identity-link stage" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.complete_phone_verification_successfully"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_use_citizen_id_option"
+    } ]
+  },
+  "prepare onboarding face recognition stage using file onboarding-ntb_01_success.csv" : {
+    "aliases" : [ "prepare onboarding face-scan stage using file onboarding-ntb_01_success.csv" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.prepare_face_recognition_stage_from_file",
+      "value" : "onboarding-ntb_01_success.csv"
+    } ]
+  },
+  "prepare pre-login contact us screen" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    } ]
+  },
+  "prepare pre-login faqs screen" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faqs.categories_visible"
+    } ]
+  },
+  "prepare pre-login more popup" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    } ]
+  },
+  "ux onboarding app resumes to get started after 2 seconds in background" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "2"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Onboarding Get Started should remain stable after 2 seconds in background"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after returning from Get Started"
+    } ]
+  },
+  "ux onboarding app resumes to get started after 10 seconds in background" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "10"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Onboarding Get Started should remain stable after 10 seconds in background"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after returning from Get Started"
+    } ]
+  },
+  "ux onboarding restart app from get started returns to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.terminate_app"
+    }, {
+      "action" : "invoke",
+      "target" : "device.launch_app"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after restarting app from Get Started"
+    } ]
+  },
+  "ux onboarding restart app from phone number screen returns to pre-login" : {
+    "aliases" : [ "Kiểm tra người dùng không thể tiếp tục Onboarding  sau khi tắt app và mở lại app" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "device.terminate_app"
+    }, {
+      "action" : "invoke",
+      "target" : "device.launch_app"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after restarting app from Phone Number screen"
+    } ]
+  },
+  "ux onboarding app resumes to phone number screen after background with input" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_phone_number",
+      "value" : "0901234567"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "5"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number screen should remain stable after background with input"
+    } ]
+  },
+  "ux onboarding notification bar on get started keeps app stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.open_notification_bar"
+    }, {
+      "action" : "invoke",
+      "target" : "device.close_notification_bar"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Get Started screen should remain stable after notification interruption"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing from Get Started"
+    } ]
+  },
+  "ux onboarding notification bar on phone number screen keeps app stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "device.open_notification_bar"
+    }, {
+      "action" : "invoke",
+      "target" : "device.close_notification_bar"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number screen should remain stable after notification interruption"
+    } ]
+  },
+  "ux onboarding brief background on get started keeps app stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Get Started screen should remain stable after brief background"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing from Get Started"
+    } ]
+  },
+  "ux onboarding brief background on phone number input keeps app stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_phone_number",
+      "value" : "0901234567"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number screen should remain stable after brief background during input"
+    } ]
+  },
+  "ux onboarding get started stable under airplane mode" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.enable_airplane_mode"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Get Started screen should remain stable under airplane mode"
+    }, {
+      "action" : "invoke",
+      "target" : "device.disable_airplane_mode"
+    }, {
+      "action" : "invoke",
+      "target" : "device.wait_seconds",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Get Started screen should remain stable after airplane mode is disabled"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing from Get Started"
+    } ]
+  },
+  "ux onboarding phone number screen stable with no wifi" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "device.disable_wifi"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number screen should remain stable without WiFi"
+    }, {
+      "action" : "invoke",
+      "target" : "device.enable_wifi"
+    }, {
+      "action" : "invoke",
+      "target" : "device.wait_seconds",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number screen should remain stable after WiFi is enabled"
+    } ]
+  },
+  "ux onboarding stable under poor wifi profile" : {
+    "aliases" : [ "Kiểm tra người dùng NTB Onboarding thất bại khi tắt kết nối mạng (5G/Wifi)" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.set_network_profile",
+      "value" : "POOR_WIFI"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Onboarding should remain stable under POOR_WIFI profile"
+    }, {
+      "action" : "invoke",
+      "target" : "device.reset_network"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing from Get Started"
+    } ]
+  },
+  "ux onboarding phone number input under regular 3g remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "device.set_network_profile",
+      "value" : "REGULAR_3G"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_phone_number",
+      "value" : "0901234567"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number input should remain stable under REGULAR_3G"
+    }, {
+      "action" : "invoke",
+      "target" : "device.reset_network"
+    } ]
+  },
+  "ux onboarding rotate on get started screen remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Get Started screen should remain stable in landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Get Started screen should remain stable in portrait"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing from Get Started"
+    } ]
+  },
+  "ux onboarding rotate on phone number screen remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number screen should remain stable in landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number screen should remain stable in portrait"
+    } ]
+  },
+  "ux onboarding rapid rotation remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Onboarding should remain stable after rapid rotation"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing from Get Started"
+    } ]
+  },
+  "ux onboarding rotate and navigate back preserves pre-login layout" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should be properly displayed after rotating to landscape and backing out"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should be properly displayed after rotating back to portrait"
+    } ]
+  },
+  "ux pre-login app resumes correctly after 2 seconds in background" : {
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should be visible before backgrounding app"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "2"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should be visible after 2 seconds in background"
+    } ]
+  },
+  "ux pre-login app resumes correctly after 10 seconds in background" : {
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should be visible before backgrounding app"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "10"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should be visible after 10 seconds in background"
+    } ]
+  },
+  "ux pre-login restart app returns to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.terminate_app"
+    }, {
+      "action" : "invoke",
+      "target" : "device.launch_app"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after restarting app"
+    } ]
+  },
+  "ux pre-login app resumes to faqs after background" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "App should remain stable after backgrounding FAQs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving FAQs"
+    } ]
+  },
+  "ux pre-login restart app from contact us returns to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before restarting app"
+    }, {
+      "action" : "invoke",
+      "target" : "device.terminate_app"
+    }, {
+      "action" : "invoke",
+      "target" : "device.launch_app"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after restarting app from Contact Us"
+    } ]
+  },
+  "ux pre-login notification bar on main screen keeps app stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.open_notification_bar"
+    }, {
+      "action" : "invoke",
+      "target" : "device.close_notification_bar"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should remain displayed after notification interruption"
+    } ]
+  },
+  "ux pre-login brief background returns to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should remain displayed after brief background"
+    } ]
+  },
+  "ux pre-login notification bar on faqs keeps app stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.open_notification_bar"
+    }, {
+      "action" : "invoke",
+      "target" : "device.close_notification_bar"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "App should remain stable on FAQs after notification interruption"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving FAQs"
+    } ]
+  },
+  "ux pre-login notification bar on contact us keeps app stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before notification interruption"
+    }, {
+      "action" : "invoke",
+      "target" : "device.open_notification_bar"
+    }, {
+      "action" : "invoke",
+      "target" : "device.close_notification_bar"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "App should remain stable on Contact Us after notification interruption"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving Contact Us"
+    } ]
+  },
+  "ux pre-login brief background on contact us keeps app stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before background interruption"
+    }, {
+      "action" : "invoke",
+      "target" : "device.send_to_background",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "App should remain stable on Contact Us after background interruption"
+    } ]
+  },
+  "ux pre-login toggle airplane mode and recover" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.enable_airplane_mode"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "Pre-login app should remain stable under airplane mode"
+    }, {
+      "action" : "invoke",
+      "target" : "device.disable_airplane_mode"
+    }, {
+      "action" : "invoke",
+      "target" : "device.wait_seconds",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should recover after airplane mode is disabled"
+    } ]
+  },
+  "ux pre-login toggle wifi and recover" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.disable_wifi"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "Pre-login app should remain stable when WiFi is disabled"
+    }, {
+      "action" : "invoke",
+      "target" : "device.enable_wifi"
+    }, {
+      "action" : "invoke",
+      "target" : "device.wait_seconds",
+      "value" : "3"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should recover after WiFi is enabled"
+    } ]
+  },
+  "ux pre-login open contact us with no network remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.disable_wifi"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "App should remain stable when opening Contact Us without network"
+    }, {
+      "action" : "invoke",
+      "target" : "device.enable_wifi"
+    } ]
+  },
+  "ux pre-login stable under poor wifi profile" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.set_network_profile",
+      "value" : "POOR_WIFI"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should remain visible under POOR_WIFI profile"
+    }, {
+      "action" : "invoke",
+      "target" : "device.reset_network"
+    } ]
+  },
+  "ux pre-login stable under regular 3g profile" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.set_network_profile",
+      "value" : "REGULAR_3G"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should remain visible under REGULAR_3G profile"
+    }, {
+      "action" : "invoke",
+      "target" : "device.reset_network"
+    } ]
+  },
+  "ux pre-login navigate to faqs under edge 2g remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.set_network_profile",
+      "value" : "EDGE_2G"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "App should remain stable when navigating to FAQs under EDGE_2G"
+    }, {
+      "action" : "invoke",
+      "target" : "device.reset_network"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving FAQs"
+    } ]
+  },
+  "ux pre-login rotate on main screen preserves layout" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should be properly displayed in landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should be properly displayed in portrait"
+    } ]
+  },
+  "ux pre-login rotate on faqs remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "FAQs should remain stable in landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "FAQs should remain stable in portrait"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving FAQs"
+    } ]
+  },
+  "ux pre-login rotate on contact us remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before rotation"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "Contact Us should remain stable in landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "Contact Us should remain stable in portrait"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving Contact Us"
+    } ]
+  },
+  "ux pre-login rotate on more popup remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "assert",
+      "target" : "more.quick_actions_visible",
+      "value" : "More popup quick actions should be visible before rotation"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "More popup should remain stable in landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving More popup"
+    } ]
+  },
+  "ux pre-login rapid rotation does not crash app" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_landscape"
+    }, {
+      "action" : "invoke",
+      "target" : "device.rotate_portrait"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.ui_elements_displayed",
+      "value" : "Pre-login UI should remain visible after rapid rotation"
+    } ]
+  },
+  "ux onboarding keyboard appears on phone number input" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_phone_input"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_visible",
+      "value" : "Keyboard should be visible on Phone Number input"
+    } ]
+  },
+  "ux onboarding keyboard hides on phone number input after back" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_phone_input"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_visible",
+      "value" : "Keyboard should be visible before pressing back"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_hidden",
+      "value" : "Keyboard should be hidden after pressing back"
+    } ]
+  },
+  "ux onboarding phone input remains stable after hiding keyboard" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.input_phone_number",
+      "value" : "0901234567"
+    }, {
+      "action" : "invoke",
+      "target" : "device.hide_keyboard"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_hidden",
+      "value" : "Keyboard should be hidden after hide keyboard action"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Phone Number screen should remain stable after hiding keyboard"
+    } ]
+  },
+  "ux onboarding back from get started returns to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing from Get Started"
+    } ]
+  },
+  "ux onboarding back from phone number screen remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Onboarding should remain stable after backing from Phone Number screen"
+    } ]
+  },
+  "ux onboarding multiple back presses from phone number return to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.navigate_to_phone_number_screen"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after multiple back presses from Phone Number screen"
+    } ]
+  },
+  "ux onboarding re-enter after going back remains stable" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing from Get Started"
+    }, {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "assert",
+      "target" : "onboarding.current_screen_stable",
+      "value" : "Onboarding should remain stable after re-entering Get Started"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after backing again"
+    } ]
+  },
+  "ux onboarding switch to pre-login features and return safely" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "onboarding.tap_i_am_new"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving onboarding"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving FAQs"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before leaving screen"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving Contact Us"
+    } ]
+  },
+  "ux pre-login keyboard appears on faqs search input" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.tap_faqs_search_input"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_visible",
+      "value" : "Keyboard should be visible on FAQs search input"
+    } ]
+  },
+  "ux pre-login keyboard hides on faqs search input after back" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.tap_faqs_search_input"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_visible",
+      "value" : "Keyboard should be visible before pressing back on FAQs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_hidden",
+      "value" : "Keyboard should be hidden after pressing back on FAQs"
+    } ]
+  },
+  "ux pre-login keyboard hides on faqs search input after hide keyboard" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.tap_faqs_search_input"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_visible",
+      "value" : "Keyboard should be visible before hiding it on FAQs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.hide_keyboard"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_hidden",
+      "value" : "Keyboard should be hidden after hide keyboard action on FAQs"
+    } ]
+  },
+  "ux pre-login keyboard supports faqs search workflow" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.tap_faqs_search_input"
+    }, {
+      "action" : "assert",
+      "target" : "device.keyboard_visible",
+      "value" : "Keyboard should be visible before searching FAQs"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.search_faqs",
+      "value" : "Loan"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faq_search_success",
+      "value" : "FAQs search should return results after typing Loan"
+    } ]
+  },
+  "ux pre-login back on main screen does not crash app" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "App should remain stable after pressing back on pre-login main screen"
+    } ]
+  },
+  "ux pre-login back from contact us returns to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before pressing back"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving Contact Us"
+    } ]
+  },
+  "ux pre-login back from faqs returns to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving FAQs"
+    } ]
+  },
+  "ux pre-login back from more popup returns to pre-login" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "assert",
+      "target" : "more.quick_actions_visible",
+      "value" : "More popup quick actions should be visible before pressing back"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving More popup"
+    } ]
+  },
+  "ux pre-login multiple back presses do not crash app" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before repeated back presses"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after first back press"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.app_stable",
+      "value" : "App should remain stable after repeated back presses"
+    } ]
+  },
+  "ux pre-login navigate through multiple screens and return safely" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_faqs"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving FAQs"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before leaving Contact Us"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving Contact Us"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after leaving More popup"
+    } ]
+  },
+  "ux pre-login return to app after opening contact us website" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before opening website"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.click_contact_us_item",
+      "value" : "website"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.return_to_app_from_external"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after returning from Contact Us website"
+    } ]
+  },
+  "ux pre-login return to app after opening contact us facebook" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_contact_us"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before opening Facebook"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.click_contact_us_item",
+      "value" : "facebook"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.return_to_app_from_external"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after returning from Contact Us Facebook"
+    } ]
+  },
+  "ux pre-login return to app after opening about us" : {
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_about_us"
+    }, {
+      "action" : "assert",
+      "target" : "more.about_us_external_opened",
+      "value" : "About Us should open externally"
+    }, {
+      "action" : "invoke",
+      "target" : "device.press_back"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.screen_displayed",
+      "value" : "Pre-login screen should be displayed after returning from About Us"
+    } ]
+  },
+  "verify contact us link call us opens correctly" : {
+    "aliases" : [ "confirm contact us call us handoff works" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before opening Call Us"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.click_contact_us_item",
+      "value" : "call us"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_link_open_result",
+      "value" : "EXTERNAL_BROWSER,IN_APP_WEBVIEW,CHOOSER_SHOWN|-|dialer|18006166"
+    } ]
+  },
+  "verify contact us link email us opens correctly" : {
+    "aliases" : [ "confirm contact us email us handoff works" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before opening Email Us"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.click_contact_us_item",
+      "value" : "email us"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_link_open_result",
+      "value" : "EXTERNAL_BROWSER,IN_APP_WEBVIEW,CHOOSER_SHOWN|-|email|support@samplebank.vn"
+    } ]
+  },
+  "verify contact us link website opens correctly" : {
+    "aliases" : [ "confirm contact us website handoff works" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before opening Website"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.click_contact_us_item",
+      "value" : "website"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_link_open_result",
+      "value" : "EXTERNAL_BROWSER,IN_APP_WEBVIEW|https://www.samplebank.vn|com.sample.bank.dev,browser|-"
+    } ]
+  },
+  "verify contact us link facebook opens correctly" : {
+    "aliases" : [ "confirm contact us facebook handoff works" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.disable_social_interceptors"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before opening Facebook"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.click_contact_us_item",
+      "value" : "facebook"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_link_open_result",
+      "value" : "EXTERNAL_BROWSER,IN_APP_WEBVIEW|-|-|SBVietNam"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.restore_social_interceptors"
+    } ]
+  },
+  "verify contact us link linkedin opens correctly" : {
+    "aliases" : [ "confirm contact us linkedin handoff works" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.disable_social_interceptors"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before opening Linkedin"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.click_contact_us_item",
+      "value" : "linkedin"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_link_open_result",
+      "value" : "EXTERNAL_BROWSER,IN_APP_WEBVIEW|-|-|national-citizen-bank"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.restore_social_interceptors"
+    } ]
+  },
+  "verify contact us link instagram opens correctly" : {
+    "aliases" : [ "confirm contact us instagram handoff works" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.disable_social_interceptors"
+    }, {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before opening Instagram"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.click_contact_us_item",
+      "value" : "instagram"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_link_open_result",
+      "value" : "EXTERNAL_BROWSER,IN_APP_WEBVIEW|-|-|nganhangquocdan"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.restore_social_interceptors"
+    } ]
+  },
+  "verify contact us x opens bank zalo official account" : {
+    "aliases" : [ "confirm contact us x opens zalo bank official account", "confirm contact us x handoff works" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_x_zalo_result",
+      "value" : "-"
+    } ]
+  },
+  "verify contact us social links open correctly" : {
+    "aliases" : [ "confirm contact us social links handoff works", "Kiểm tra điều hướng khi nhấn icon Social Media" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before validating all social links"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_social_links_open_result",
+      "value" : "all"
+    } ]
+  },
+  "verify contact us call us no-handler fallback" : {
+    "aliases" : [ "confirm contact us call us no-handler fallback works", "Kiểm tra trường hợp số điện thoại không khả dụng" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before validating dialer unavailable fallback"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_call_no_handler_result",
+      "value" : "no-handler"
+    } ]
+  },
+  "verify contact us email no-handler fallback" : {
+    "aliases" : [ "confirm contact us email no-handler fallback works", "Kiểm tra trường hợp chưa cài đặt ứng dụng email nào" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before validating email unavailable fallback"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_email_no_handler_result",
+      "value" : "no-handler"
+    } ]
+  },
+  "verify contact us website chooser fallback" : {
+    "aliases" : [ "confirm contact us website chooser fallback works", "Trường hợp không có trình duyệt mặc định" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible before validating website chooser fallback"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.verify_contact_us_website_chooser_result",
+      "value" : "chooser"
+    } ]
+  },
+  "verify contact us buttons" : {
+    "aliases" : [ "confirm contact us actions are visible" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.buttons_visible",
+      "value" : "Contact Us buttons should be visible"
+    } ]
+  },
+  "verify contact us information" : {
+    "aliases" : [ "confirm contact us details are visible" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "contact_us.information_visible",
+      "value" : "Contact Us information should be visible"
+    } ]
+  },
+  "verify faqs categories" : {
+    "aliases" : [ "confirm faq categories are visible" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "pre_login.faqs.categories_visible",
+      "value" : "FAQ categories should be visible"
+    } ]
+  },
+  "verify faqs first item can expand and collapse" : {
+    "aliases" : [ "confirm faq first item expands and collapses", "UI FAQ expand/collapse", "TC_UI_29" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "pre_login.faqs.first_item_expand_collapse_works",
+      "value" : "First FAQ item should expand and collapse when tapped twice"
+    } ]
+  },
+  "verify faqs search success for keyword empty" : {
+    "aliases" : [ "confirm faq search returns results for keyword empty" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.search_faqs",
+      "value" : ""
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faq_search_success",
+      "value" : "FAQs search should succeed for empty keyword"
+    } ]
+  },
+  "verify faqs search success for keyword Accounts" : {
+    "aliases" : [ "confirm faq search returns results for keyword Accounts" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.faqs.open_accounts_category"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faq_search_success",
+      "value" : "FAQs search should succeed for Accounts keyword"
+    } ]
+  },
+  "verify faqs search success for keyword Loan" : {
+    "aliases" : [ "confirm faq search returns results for keyword Loan" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.faqs.open_loan_category"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faq_search_success",
+      "value" : "FAQs search should succeed for Loan keyword"
+    } ]
+  },
+  "verify faqs search success for keyword Deposits" : {
+    "aliases" : [ "confirm faq search returns results for keyword Deposits" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.faqs.open_deposits_category"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faq_search_success",
+      "value" : "FAQs search should succeed for Deposits keyword"
+    } ]
+  },
+  "verify faqs categories remain visible after searching special characters" : {
+    "aliases" : [ "confirm faq categories stay visible after special-character search" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.search_faqs",
+      "value" : "!@#$%^"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faqs.categories_visible",
+      "value" : "FAQ categories should remain visible after searching special characters"
+    } ]
+  },
+  "verify faqs no result for keyword notExistKeywork" : {
+    "aliases" : [ "confirm faq search shows no result for keyword notExistKeywork", "Kiểm tra khi không có kết quả tìm kiếm", "TC_UI_19" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.search_faqs",
+      "value" : "notExistKeywork"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faq_no_result_visible",
+      "value" : "No FAQs found message should be displayed for not existing keyword"
+    } ]
+  },
+  "verify faqs search reset after clearing keyword loan" : {
+    "aliases" : [ "confirm faq search reset restores categories after clearing keyword loan" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.search_faqs",
+      "value" : "bank"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faq_search_success",
+      "value" : "FAQs search should succeed for bank keyword before reset"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.clear_faqs_search"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.faqs.categories_visible",
+      "value" : "FAQ categories should be visible after clearing search"
+    } ]
+  },
+  "verify more popup quick actions" : {
+    "aliases" : [ "confirm more quick actions are visible" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "more.quick_actions_visible",
+      "value" : "More popup quick actions should be visible"
+    } ]
+  },
+  "verify more exchange rate quick action" : {
+    "aliases" : [ "confirm more exchange rate quick action is visible", "Verify màn hình Exchange rates", "Verify \" Exchange rate\" screen", "Kiểm tra Button \"Exchange rate\"" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "more.exchange_rate_quick_action_visible",
+      "value" : "Exchange Rate quick action should be visible"
+    } ]
+  },
+  "verify exchange rate screen" : {
+    "aliases" : [ "confirm exchange rate screen is visible", "Verify FX list hiển thị" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_exchange_rate"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate_screen_visible",
+      "value" : "Exchange Rate screen should be displayed"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.buy_sell_visible",
+      "value" : "Exchange Rate list should expose Currency, Buy, and Sell columns"
+    } ]
+  },
+  "verify exchange rate search is visible" : {
+    "aliases" : [ "confirm exchange rate search is visible", "UI FX list" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_exchange_rate"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.search_visible",
+      "value" : "Exchange Rate search should be visible"
+    } ]
+  },
+  "verify exchange rate search accepts input" : {
+    "aliases" : [ "confirm exchange rate search accepts input", "FX Search >10 ký tự", "Validation FX search alphabet + space" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_exchange_rate"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.exchange_rate.input_search_keyword",
+      "value" : "usd"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.search_stable",
+      "value" : "Exchange Rate search should remain stable after entering a keyword"
+    } ]
+  },
+  "verify exchange rate conversion screen is accessible" : {
+    "aliases" : [ "confirm exchange rate conversion screen is accessible", "Verify Convert BUY/SELL", "TC_PL_26" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_exchange_rate"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.exchange_rate.tap_right_control"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.convert_screen_visible",
+      "value" : "Exchange Rate conversion screen should show Buy and Sell tabs"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.buy_tab_selected",
+      "value" : "Buy tab should be selected by default on the conversion screen"
+    } ]
+  },
+  "verify exchange rate buy tab is selected by default" : {
+    "aliases" : [ "confirm exchange rate buy tab is selected by default" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_exchange_rate"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.exchange_rate.tap_right_control"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.buy_tab_selected",
+      "value" : "Buy tab should remain selected after opening the conversion screen"
+    } ]
+  },
+  "verify exchange rate sell tab is accessible" : {
+    "aliases" : [ "confirm exchange rate sell tab is accessible" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "assert",
+      "target" : "more.quick_actions_visible",
+      "value" : "[checkpoint] More popup quick actions visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_exchange_rate"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate_screen_visible",
+      "value" : "[checkpoint] Exchange rate screen visible"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.buy_sell_visible",
+      "value" : "[checkpoint] Buy/Sell columns visible"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.search_visible",
+      "value" : "[checkpoint] Exchange rate search visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.exchange_rate.tap_right_control"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.convert_screen_visible",
+      "value" : "[checkpoint] Conversion screen visible"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.buy_tab_selected",
+      "value" : "[checkpoint] Buy tab selected by default"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.exchange_rate.tap_sell_tab"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.sell_tab_selected",
+      "value" : "Sell tab should be selectable on the conversion screen"
+    } ]
+  },
+  "verify exchange rate api fail shows error" : {
+    "aliases" : [ "confirm exchange rate api fail shows error", "FX API fail", "TC_PL_23" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "device.disable_connectivity_adb"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_exchange_rate"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.exchange_rate.api_error_visible",
+      "value" : "Exchange Rate should show a retrieval error when the network is unavailable"
+    }, {
+      "action" : "invoke",
+      "target" : "device.enable_connectivity_adb"
+    } ]
+  },
+  "verify more calculator quick action" : {
+    "aliases" : [ "confirm more calculator quick action is visible", "Verify màn hình Loan Calculator", "Verify màn hình Fixed Deposit Calculator", "Verify màn hình Fixed Deposit Calculator after click on reset button", "Verify \"Loan calculator\" screen", "Kiểm tra Button \"Calculator\"" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "more.calculator_quick_action_visible",
+      "value" : "Calculator quick action should be visible"
+    } ]
+  },
+  "verify calculator screen" : {
+    "aliases" : [ "confirm calculator screen is visible", "Verify Loan Calculator tính toán", "Verify FD Calculator tính toán" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator_screen_visible",
+      "value" : "Calculator screen should be displayed"
+    } ]
+  },
+  "verify calculator controls are visible" : {
+    "aliases" : [ "confirm calculator controls are visible", "Verify Payout Frequency hoạt động", "UI Loan slider", "UI FD slider" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.actions_visible",
+      "value" : "Calculator actions should be visible"
+    } ]
+  },
+  "verify calculator loans tab is accessible" : {
+    "aliases" : [ "confirm calculator loans tab is accessible", "Verify View Schedule" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator_screen_visible",
+      "value" : "[checkpoint] Calculator screen visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.open_loans_tab"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.loans_tab_visible",
+      "value" : "Calculator loans tab should be visible"
+    } ]
+  },
+  "verify calculator reset action is available" : {
+    "aliases" : [ "confirm calculator reset action is available" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.tap_reset"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.savings_tab_visible",
+      "value" : "Calculator should remain stable after reset"
+    } ]
+  },
+  "verify calculator reset restores defaults" : {
+    "aliases" : [ "confirm calculator reset restores defaults", "Verify màn hình Fixed Deposit Calculator after click on reset button" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator_screen_visible",
+      "value" : "[checkpoint] Calculator screen visible"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.actions_visible",
+      "value" : "[checkpoint] Calculator controls visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.tap_reset"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.savings_tab_visible",
+      "value" : "[checkpoint] Reset action available — savings tab visible"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.reset_applied",
+      "value" : "Calculator reset should restore default values"
+    } ]
+  },
+  "verify calculator calculate action keeps screen stable" : {
+    "aliases" : [ "confirm calculator calculate action keeps screen stable", "API fail khi Calculate" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.tap_calculate"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.calculate_stable",
+      "value" : "Calculator should remain stable after calculate"
+    } ]
+  },
+  "verify calculator large loan amount still shows result" : {
+    "aliases" : [ "confirm calculator large loan amount still shows result", "Loan Amount > max", "TC_PL_19" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.open_loans_tab"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.input_first_value",
+      "value" : "100000000000"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.input_second_value",
+      "value" : "12"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.input_third_value",
+      "value" : "12"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.tap_calculate"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.result_visible",
+      "value" : "Calculator should show a result screen for a large loan amount input"
+    } ]
+  },
+  "verify calculator result offers open deposit cta" : {
+    "aliases" : [ "confirm calculator result offers open deposit cta", "NTB click Open Deposit", "TC_PL_22" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.tap_calculate"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.open_deposit_visible",
+      "value" : "Calculator result should offer the Open Deposit call to action"
+    } ]
+  },
+  "verify calculator loan amount input is numeric only" : {
+    "aliases" : [ "confirm calculator loan amount input is numeric only", "Validation Loan Amount numeric only", "TC_UI_10" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.open_loans_tab"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.input_first_value",
+      "value" : "abc###"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.first_input_numeric_only",
+      "value" : "Loan amount field should accept numeric characters only"
+    } ]
+  },
+  "verify calculator tenure stays within supported range" : {
+    "aliases" : [ "confirm calculator tenure stays within supported range", "Validation Tenure 1-60", "TC_UI_11" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.open_loans_tab"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.input_second_value",
+      "value" : "61"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.second_input_within_loan_range",
+      "value" : "Loan tenure should remain within the supported 1-60 month range"
+    } ]
+  },
+  "verify fixed-deposit interest input is numeric only" : {
+    "aliases" : [ "confirm fixed-deposit interest input is numeric only", "Validation FD interest numeric", "TC_UI_12" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_calculator"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.open_savings_tab"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.calculator.input_third_value",
+      "value" : "rate!"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.calculator.third_input_numeric_only",
+      "value" : "Fixed deposit interest field should accept numeric characters only"
+    } ]
+  },
+  "verify more locate us quick action" : {
+    "aliases" : [ "confirm more locate us quick action is visible", "Verify \" Locate Us\" screen", "Kiểm tra Button \"Locate us\"" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "more.locate_us_quick_action_visible",
+      "value" : "Locate Us quick action should be visible"
+    } ]
+  },
+  "verify locate us screen" : {
+    "aliases" : [ "confirm locate us screen is visible", "Verify Locate Us hiển thị map" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_locate_us"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us_screen_visible",
+      "value" : "Locate Us screen should be displayed"
+    } ]
+  },
+  "verify locate us requests device location when gps is off" : {
+    "aliases" : [ "confirm locate us requests device location when gps is off", "GPS tắt", "TC_PL_25" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.locate_us.capture_location_off_probe"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.location_prompt_visible_after_probe",
+      "value" : "Locate Us should request device location when GPS is off"
+    } ]
+  },
+  "verify locate us filters are visible" : {
+    "aliases" : [ "confirm locate us filters are visible", "Verify filter All/Kiosk/Branch" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_locate_us"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.filters_visible",
+      "value" : "Locate Us filters should be visible"
+    } ]
+  },
+  "verify locate us map controls are visible" : {
+    "aliases" : [ "confirm locate us map controls are visible", "UI map layout" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "assert",
+      "target" : "more.quick_actions_visible",
+      "value" : "[checkpoint] More popup quick actions visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_locate_us"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us_screen_visible",
+      "value" : "[checkpoint] Locate Us screen visible"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.map_controls_visible",
+      "value" : "Locate Us map controls should be visible"
+    } ]
+  },
+  "verify locate us branch filter is accessible" : {
+    "aliases" : [ "confirm locate us branch filter is accessible" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_locate_us"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.filters_visible",
+      "value" : "Wait for Locate Us filters to load"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.locate_us.tap_filter_branch"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.filters_visible",
+      "value" : "Locate Us filters should remain visible after selecting Branch"
+    } ]
+  },
+  "verify locate us search accepts input" : {
+    "aliases" : [ "confirm locate us search accepts input", "Validation Locate search", "TC_UI_14" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_locate_us"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.map_controls_visible",
+      "value" : "Wait for Locate Us map controls to load before interacting"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.locate_us.input_search_keyword",
+      "value" : "hanoi"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.search_stable",
+      "value" : "Locate Us search should remain stable after entering a keyword"
+    } ]
+  },
+  "verify locate us branch filter keeps screen stable" : {
+    "aliases" : [ "confirm locate us branch filter keeps screen stable", "TC_PL_28" ],
+    "steps" : [ {
+      "action" : "invoke",
+      "target" : "pre_login.access_more"
+    }, {
+      "action" : "assert",
+      "target" : "more.quick_actions_visible",
+      "value" : "[checkpoint] More popup quick actions visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_locate_us"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us_screen_visible",
+      "value" : "[checkpoint] Locate Us screen visible"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.filters_visible",
+      "value" : "[checkpoint] Locate Us filters visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.locate_us.tap_filter_branch"
+    }, {
+      "action" : "assert",
+      "target" : "pre_login.locate_us.branch_filter_stable",
+      "value" : "Locate Us should remain stable after applying Branch filter"
+    } ]
+  },
+  "verify more about us quick action" : {
+    "aliases" : [ "confirm more about us quick action is visible", "Kiểm tra Button \"About us\"" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "more.about_us_quick_action_visible",
+      "value" : "About Us quick action should be visible"
+    } ]
+  },
+  "verify more about us screen" : {
+    "aliases" : [ "confirm about us opens externally" ],
+    "steps" : [ {
+      "action" : "assert",
+      "target" : "more.quick_actions_visible",
+      "value" : "[checkpoint] More popup quick actions visible"
+    }, {
+      "action" : "invoke",
+      "target" : "pre_login.access_about_us"
+    }, {
+      "action" : "assert",
+      "target" : "more.about_us_external_opened",
+      "value" : "About Us should open correctly"
+    } ]
+  }
+}
